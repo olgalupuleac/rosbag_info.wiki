@@ -13,7 +13,7 @@ To build this project you need to create catkin_ws, following this instruction <
 
 The project is not finished yet. The main incompleteness is that it does not provide any information about frequency. It will be done in the nearest future. Also no optimizations were made for version 1.02 which is outdated (the current version is 2.00). There are some other less noticeable flaws which must be improved.
 
-I cannot guarantee that this code works correctly (see previous paragraph) but I suppose that it does on most files, unless I missed something. I tested it on files downloaded from here <http://projects.csail.mit.edu/stata/downloads.php>. Run both the original *rosbag info* tool and this code on chosen file and compare results. It may be easier to redirect output to files and use *diff* command to compare them.
+I cannot guarantee that this code works correctly (see previous paragraph) but I suppose that it does on most files, unless I missed something. I tested it on files downloaded from here <http://projects.csail.mit.edu/stata/downloads.php>. Run both the original *rosbag info* tool and this code on chosen file and compare results. It may be easier to redirect output to files and use *diff* command to compare them. To install the original tool follow this link <http://wiki.ros.org/ROS/Installation>.
 
 
 
